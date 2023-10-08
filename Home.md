@@ -15,7 +15,7 @@ Windows
 py -m pip install SyntaxHighlighterS
 ```
 
-After doing so proceed to type ```import SyntaxHighlighterS``` or ```from SyntaxHighlighterS import SyntaxHighlighter```, if you have done all of these steps please check out the rest of the documentary for more info on how to code with the library.
+After doing so proceed to type ```import SyntaxHighlighterS``` or ```from SyntaxHighlighterS.main import SyntaxHighlighter```, if you have done all of these steps please check out the rest of the documentary for more info on how to code with the library.
 
 ## Attributions
 The Syntax Highlighter S library is made with the ```re``` module for patterns and regular expressions, and takes use of the ```tkinter``` library for it's main usage.
